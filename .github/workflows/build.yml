@@ -289,7 +289,7 @@ jobs:
       matrix:
         runner: [ubuntu-latest]
         target: [linux64,win64]
-        variant: [nonfree, nonfree-shared, nonfree 4.4, nonfree 5.1, nonfree 6.1, nonfree 7.1, nonfree 8.1, nonfree 9.0]
+        variant: [nonfree, nonfree-shared, nonfree 4.4, nonfree 5.1, nonfree 6.1, nonfree 7.1, nonfree 8.1, nonfree 9.1]
     steps:
       - name: Checkout
         uses: actions/checkout@v7
